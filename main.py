@@ -1,5 +1,6 @@
 """A dying battery delivers its verdict on Sunday dinner."""
 
+# The 61% detail lands last on purpose: it is the punchline timing.
 import os
 
 # The whole scene in one breath: a weekly family dinner spent
